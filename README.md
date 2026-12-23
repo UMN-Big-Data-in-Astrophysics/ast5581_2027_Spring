@@ -8,7 +8,7 @@ Course materials for Big Data in Astrophysics
 
 * Lectures are in directories named XY/ where XY/ is the number of the week
 
-* Homework assignments are in the UMN github (https://github.umn.edu/umn-csci-5581-S27/assignments) - there are instructions in there for submitting your work
+* Homework assignments are in GitHub (https://github.com/umn-ast-5581-S27/assignments) - there are instructions in there for submitting your work
 
 * Solutions to homework assignments will be posted over the weekend after the Saturday they were due
 
