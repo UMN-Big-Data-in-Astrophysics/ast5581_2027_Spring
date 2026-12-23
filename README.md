@@ -1,6 +1,6 @@
 # AST 5581 / PHYS 5581 / CSCI 5581 / STAT 5581 : Big Data in Astrophysics
-### Michael Coughlin 
-#### MW 9:05-11:00
+### Michael Coughlin (Instructor), Derek Perera (TA, perer030@umn.edu)
+#### MW 9:05-11:00 (Lind L102)
 
 Course materials for Big Data in Astrophysics
 
